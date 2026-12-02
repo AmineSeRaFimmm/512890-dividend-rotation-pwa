@@ -6,9 +6,9 @@
   "position_value": 39463.8,
   "current_position_ratio": 0.39463800000000004,
   "pending_order": null,
-  "last_update": "2026-11-30T23:24:28",
+  "last_update": "2026-12-02T07:59:18",
   "signal_state": "S2 初步确认",
-  "state_days_held": 1,
+  "state_days_held": 2,
   "trade_log": [
     {
       "signal_date": "2026-07-20",

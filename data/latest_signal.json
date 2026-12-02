@@ -1,49 +1,45 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "current_state": "S2 初步确认",
   "target_state": "S2 初步确认",
   "current_position": 0.4,
   "target_position": 0.4,
-  "total_score": 4,
+  "total_score": 5,
   "action": "HOLD",
   "action_amount": 0.0,
   "action_shares_estimate": null,
   "cards": [
     {
       "name": "相对强弱 R",
-      "value": 1.208,
+      "value": 1.19,
       "score": 3,
       "status": "红利确认",
-      "detail": "R=1.208，跌破1.64，科技相对红利优势明显收缩。"
+      "detail": "R=1.190，跌破1.64，科技相对红利优势明显收缩。"
     },
     {
       "name": "512890趋势",
       "value": 1.241,
       "score": 0,
       "status": "红利弱势",
-      "detail": "512890收盘1.241低于MA5=1.252。"
+      "detail": "512890收盘1.241低于MA5=1.247。"
     },
     {
       "name": "512890承接 CLV",
-      "value": 0.353,
+      "value": 0.545,
       "score": 1,
       "status": "中性震荡",
-      "detail": "CLV=0.353，承接不强。"
+      "detail": "CLV=0.545，承接不强。"
     },
     {
       "name": "科技拥挤/钝化",
-      "value": 0.868,
-      "score": 0,
-      "status": "科技仍强",
-      "detail": "588000站上MA5且K_CLV>0.70，科技未钝化。"
+      "value": 0.64,
+      "score": 1,
+      "status": "科技放缓",
+      "detail": "588000仍在MA5上方，但日内强度下降。"
     }
   ],
-  "reasons": [
-    "S2→S1：初步确认失败，至少3个减仓条件成立。"
-  ],
-  "warnings": [
-    "S2最短持有期：已持有1个信号日，未满3个信号日，暂缓降仓。"
-  ],
+  "reasons": [],
+  "warnings": [],
   "hard_flags": {
     "strong_rotation": true,
     "trend_confirmed": false,
@@ -52,17 +48,17 @@
     "stop_loss": false
   },
   "raw": {
-    "r_tech_dividend": 1.2078968573730862,
-    "r_ma3": 1.1153590605553534,
+    "r_tech_dividend": 1.1901692183722803,
+    "r_ma3": 1.187530853498857,
     "r_ma3_falling": false,
     "close_512890": 1.241,
-    "ma5_512890": 1.2518,
-    "ma10_512890": 1.2584,
-    "ma20_512890": 1.2479,
-    "clv_512890": 0.35294117647059053,
-    "close_588000": 1.499,
-    "ma5_588000": 1.3504,
-    "clv_588000": 0.8679245283018886,
+    "ma5_512890": 1.2472,
+    "ma10_512890": 1.2539,
+    "ma20_512890": 1.24875,
+    "clv_512890": 0.545454545454551,
+    "close_588000": 1.477,
+    "ma5_588000": 1.4214000000000002,
+    "clv_588000": 0.64,
     "market_up_ratio": null
   },
   "current_position_pct": 40,
@@ -71,20 +67,10 @@
     "source": "512890:eastmoney_direct;588000:eastmoney_direct",
     "amount_basis": "512890:reported_amount;588000:reported_amount",
     "update_mode": "daily_incremental",
-    "updated_at": "2026-11-30T23:24:28",
-    "signal_date": "2026-11-30",
+    "updated_at": "2026-12-02T07:59:18",
+    "signal_date": "2026-12-02",
     "next_execution": null,
-    "executed_trade_from_previous_signal": {
-      "signal_date": "2026-11-27",
-      "trade_date": "2026-11-30",
-      "side": "SELL",
-      "open_price": 1.24,
-      "planned_amount": 30000.0,
-      "executed_amount": 29884.0,
-      "shares": 24100,
-      "execution_status": "NORMAL_EXECUTE",
-      "execution_reason": "卖出信号不设低开保护，T+1开盘执行。"
-    },
+    "executed_trade_from_previous_signal": null,
     "portfolio": {
       "capital": 100000.0,
       "cash": 59933.7,
@@ -93,9 +79,9 @@
       "position_value": 39463.8,
       "current_position_ratio": 0.39463800000000004,
       "pending_order": null,
-      "last_update": "2026-11-30T23:24:28",
+      "last_update": "2026-12-02T07:59:18",
       "signal_state": "S2 初步确认",
-      "state_days_held": 1,
+      "state_days_held": 2,
       "trade_log": [
         {
           "signal_date": "2026-07-20",
