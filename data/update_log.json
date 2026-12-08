@@ -1,10 +1,10 @@
 {
-  "last_update": "2026-12-07T23:50:24",
+  "last_update": "2026-12-08T21:58:15",
   "source": "512890:sina_direct;588000:sina_direct",
   "amount_basis": "512890:reported_or_close_times_volume;588000:reported_or_close_times_volume",
   "update_mode": "daily_incremental",
-  "rows": 657,
-  "latest_date": "2026-12-07",
+  "rows": 658,
+  "latest_date": "2026-12-08",
   "lookback_days": 15,
   "data_policy": "bootstrap-history rebuilds the real historical archive once; daily Actions use short-window real-data incremental updates only. Offline sample is local-test only."
 }

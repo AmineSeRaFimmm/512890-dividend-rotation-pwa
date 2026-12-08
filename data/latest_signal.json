@@ -1,46 +1,44 @@
 {
-  "date": "2026-12-07",
-  "current_state": "S2 初步确认",
+  "date": "2026-12-08",
+  "current_state": "S3 主仓持有",
   "target_state": "S3 主仓持有",
-  "current_position": 0.4,
+  "current_position": 0.7,
   "target_position": 0.7,
-  "total_score": 9,
-  "action": "BUY_512890",
-  "action_amount": 29999.999999999993,
-  "action_shares_estimate": 24000,
+  "total_score": 6,
+  "action": "HOLD",
+  "action_amount": 0.0,
+  "action_shares_estimate": null,
   "cards": [
     {
       "name": "相对强弱 R",
-      "value": 1.122,
+      "value": 1.16,
       "score": 3,
       "status": "红利确认",
-      "detail": "R=1.122，跌破1.64，科技相对红利优势明显收缩。"
+      "detail": "R=1.160，跌破1.64，科技相对红利优势明显收缩。"
     },
     {
       "name": "512890趋势",
-      "value": 1.249,
+      "value": 1.248,
       "score": 2,
       "status": "红利修复",
       "detail": "512890站上MA10，但未站上MA20。"
     },
     {
       "name": "512890承接 CLV",
-      "value": 0.769,
-      "score": 2,
-      "status": "有承接",
-      "detail": "CLV=0.769，出现强承接，但连续性不足。"
+      "value": 0.389,
+      "score": 1,
+      "status": "中性震荡",
+      "detail": "CLV=0.389，承接不强。"
     },
     {
       "name": "科技拥挤/钝化",
-      "value": 0.018,
-      "score": 2,
-      "status": "科技钝化",
-      "detail": "588000 K_CLV<0.40，出现高位钝化迹象。"
+      "value": 0.778,
+      "score": 0,
+      "status": "科技仍强",
+      "detail": "588000站上MA5且K_CLV>0.70，科技未钝化。"
     }
   ],
-  "reasons": [
-    "S2→S3：需要R<1.64且3日均线下行、512890站上MA10、连续2日强承接、科技转弱。"
-  ],
+  "reasons": [],
   "warnings": [],
   "hard_flags": {
     "strong_rotation": true,
@@ -50,58 +48,50 @@
     "stop_loss": false
   },
   "raw": {
-    "r_tech_dividend": 1.121697357886309,
-    "r_ma3": 1.152814673812914,
+    "r_tech_dividend": 1.1602564102564101,
+    "r_ma3": 1.1467288999565424,
     "r_ma3_falling": true,
-    "close_512890": 1.249,
-    "ma5_512890": 1.2438,
-    "ma10_512890": 1.2478,
-    "ma20_512890": 1.25035,
-    "clv_512890": 0.7692307692307758,
-    "close_588000": 1.401,
-    "ma5_588000": 1.4460000000000002,
-    "clv_588000": 0.018181818181820162,
+    "close_512890": 1.248,
+    "ma5_512890": 1.2442,
+    "ma10_512890": 1.2471,
+    "ma20_512890": 1.2509000000000001,
+    "clv_512890": 0.3888888888888875,
+    "close_588000": 1.448,
+    "ma5_588000": 1.4454,
+    "clv_588000": 0.7777777777777778,
     "market_up_ratio": null
   },
-  "current_position_pct": 40,
+  "current_position_pct": 70,
   "target_position_pct": 70,
   "auto_update": {
     "source": "512890:sina_direct;588000:sina_direct",
     "amount_basis": "512890:reported_or_close_times_volume;588000:reported_or_close_times_volume",
     "update_mode": "daily_incremental",
-    "updated_at": "2026-12-07T23:50:24",
-    "signal_date": "2026-12-07",
-    "next_execution": {
+    "updated_at": "2026-12-08T21:58:15",
+    "signal_date": "2026-12-08",
+    "next_execution": null,
+    "executed_trade_from_previous_signal": {
       "signal_date": "2026-12-07",
-      "side": "BUY_512890",
-      "asset": "512890",
+      "trade_date": "2026-12-08",
+      "side": "BUY",
+      "open_price": 1.249,
       "planned_amount": 30000.0,
-      "signal_close": 1.249,
-      "estimated_shares_at_signal_close": 24000,
-      "status": "PENDING_NEXT_OPEN",
-      "execution_rule": "T日收盘后出信号，下一交易日开盘执行；买入高开>0.8%降额，高开>1.5%暂缓；卖出直接执行。"
+      "executed_amount": 29976.0,
+      "shares": 24000,
+      "execution_status": "NORMAL_EXECUTE",
+      "execution_reason": "开盘价未高于信号日收盘价0.8%，正常执行。"
     },
-    "executed_trade_from_previous_signal": null,
     "portfolio": {
       "capital": 100000.0,
-      "cash": 59933.7,
-      "shares_512890": 31800,
-      "average_cost": 1.2483127278610475,
-      "position_value": 39718.2,
-      "current_position_ratio": 0.39718200000000004,
-      "pending_order": {
-        "signal_date": "2026-12-07",
-        "side": "BUY_512890",
-        "asset": "512890",
-        "planned_amount": 30000.0,
-        "signal_close": 1.249,
-        "estimated_shares_at_signal_close": 24000,
-        "status": "PENDING_NEXT_OPEN",
-        "execution_rule": "T日收盘后出信号，下一交易日开盘执行；买入高开>0.8%降额，高开>1.5%暂缓；卖出直接执行。"
-      },
-      "last_update": "2026-12-07T23:50:24",
-      "signal_state": "S2 初步确认",
-      "state_days_held": 5,
+      "cash": 29957.7,
+      "shares_512890": 55800,
+      "average_cost": 1.248608328781027,
+      "position_value": 69638.4,
+      "current_position_ratio": 0.6963839999999999,
+      "pending_order": null,
+      "last_update": "2026-12-08T21:58:15",
+      "signal_state": "S3 主仓持有",
+      "state_days_held": 1,
       "trade_log": [
         {
           "signal_date": "2026-07-20",
@@ -454,6 +444,17 @@
           "shares": 24100,
           "execution_status": "NORMAL_EXECUTE",
           "execution_reason": "卖出信号不设低开保护，T+1开盘执行。"
+        },
+        {
+          "signal_date": "2026-12-07",
+          "trade_date": "2026-12-08",
+          "side": "BUY",
+          "open_price": 1.249,
+          "planned_amount": 30000.0,
+          "executed_amount": 29976.0,
+          "shares": 24000,
+          "execution_status": "NORMAL_EXECUTE",
+          "execution_reason": "开盘价未高于信号日收盘价0.8%，正常执行。"
         }
       ]
     },
