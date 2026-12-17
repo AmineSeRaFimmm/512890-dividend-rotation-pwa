@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-16",
-  "current_state": "S2 初步确认",
-  "target_state": "S1 观察仓",
-  "current_position": 0.4,
-  "target_position": 0.2,
+  "date": "2026-12-17",
+  "current_state": "S1 观察仓",
+  "target_state": "S0 空仓等待",
+  "current_position": 0.2,
+  "target_position": 0.0,
   "total_score": 5,
   "action": "SELL_512890",
   "action_amount": 20000.0,
-  "action_shares_estimate": 16100,
+  "action_shares_estimate": 16200,
   "cards": [
     {
       "name": "相对强弱 R",
-      "value": 1.146,
+      "value": 1.15,
       "score": 3,
       "status": "红利确认",
-      "detail": "R=1.146，跌破1.64，科技相对红利优势明显收缩。"
+      "detail": "R=1.150，跌破1.64，科技相对红利优势明显收缩。"
     },
     {
       "name": "512890趋势",
-      "value": 1.238,
+      "value": 1.231,
       "score": 0,
       "status": "红利弱势",
-      "detail": "512890收盘1.238低于MA5=1.246。"
+      "detail": "512890收盘1.231低于MA5=1.243。"
     },
     {
       "name": "512890承接 CLV",
-      "value": 0.0,
+      "value": 0.1,
       "score": 0,
       "status": "尾盘弱势",
-      "detail": "CLV=0.000，收盘接近日内低位。"
+      "detail": "CLV=0.100，收盘接近日内低位。"
     },
     {
       "name": "科技拥挤/钝化",
-      "value": 0.373,
+      "value": 0.25,
       "score": 2,
       "status": "科技钝化",
       "detail": "588000 K_CLV<0.40，出现高位钝化迹象。"
     }
   ],
   "reasons": [
-    "S2→S1：初步确认失败，至少3个减仓条件成立。"
+    "S1→S0：观察仓失败，触发清仓条件。"
   ],
   "warnings": [],
   "hard_flags": {
@@ -50,58 +50,68 @@
     "stop_loss": false
   },
   "raw": {
-    "r_tech_dividend": 1.1462035541195477,
-    "r_ma3": 1.1367004119913549,
+    "r_tech_dividend": 1.150284321689683,
+    "r_ma3": 1.1441626252697434,
     "r_ma3_falling": false,
-    "close_512890": 1.238,
-    "ma5_512890": 1.2458,
-    "ma10_512890": 1.2449,
-    "ma20_512890": 1.2494,
-    "clv_512890": 0.0,
-    "close_588000": 1.419,
-    "ma5_588000": 1.4294,
-    "clv_588000": 0.3725490196078445,
+    "close_512890": 1.231,
+    "ma5_512890": 1.2429999999999999,
+    "ma10_512890": 1.2442,
+    "ma20_512890": 1.24765,
+    "clv_512890": 0.10000000000001111,
+    "close_588000": 1.416,
+    "ma5_588000": 1.4186,
+    "clv_588000": 0.25,
     "market_up_ratio": null
   },
-  "current_position_pct": 40,
-  "target_position_pct": 20,
+  "current_position_pct": 20,
+  "target_position_pct": 0,
   "auto_update": {
     "source": "512890:eastmoney_direct;588000:eastmoney_direct",
     "amount_basis": "512890:reported_amount;588000:reported_amount",
     "update_mode": "daily_incremental",
-    "updated_at": "2026-12-16T19:55:39",
-    "signal_date": "2026-12-16",
+    "updated_at": "2026-12-17T16:34:33",
+    "signal_date": "2026-12-17",
     "next_execution": {
-      "signal_date": "2026-12-16",
+      "signal_date": "2026-12-17",
       "side": "SELL_512890",
       "asset": "512890",
       "planned_amount": 20000.0,
-      "signal_close": 1.238,
-      "estimated_shares_at_signal_close": 16100,
+      "signal_close": 1.231,
+      "estimated_shares_at_signal_close": 16200,
       "status": "PENDING_NEXT_OPEN",
       "execution_rule": "T日收盘后出信号，下一交易日开盘执行；买入高开>0.8%降额，高开>1.5%暂缓；卖出直接执行。"
     },
-    "executed_trade_from_previous_signal": null,
+    "executed_trade_from_previous_signal": {
+      "signal_date": "2026-12-16",
+      "trade_date": "2026-12-17",
+      "side": "SELL",
+      "open_price": 1.237,
+      "planned_amount": 20000.0,
+      "executed_amount": 19915.7,
+      "shares": 16100,
+      "execution_status": "NORMAL_EXECUTE",
+      "execution_reason": "卖出信号不设低开保护，T+1开盘执行。"
+    },
     "portfolio": {
       "capital": 100000.0,
-      "cash": 59914.0,
-      "shares_512890": 31700,
+      "cash": 79829.7,
+      "shares_512890": 15600,
       "average_cost": 1.248608328781027,
-      "position_value": 39244.6,
-      "current_position_ratio": 0.39244599999999996,
+      "position_value": 19203.6,
+      "current_position_ratio": 0.192036,
       "pending_order": {
-        "signal_date": "2026-12-16",
+        "signal_date": "2026-12-17",
         "side": "SELL_512890",
         "asset": "512890",
         "planned_amount": 20000.0,
-        "signal_close": 1.238,
-        "estimated_shares_at_signal_close": 16100,
+        "signal_close": 1.231,
+        "estimated_shares_at_signal_close": 16200,
         "status": "PENDING_NEXT_OPEN",
         "execution_rule": "T日收盘后出信号，下一交易日开盘执行；买入高开>0.8%降额，高开>1.5%暂缓；卖出直接执行。"
       },
-      "last_update": "2026-12-16T19:55:39",
-      "signal_state": "S2 初步确认",
-      "state_days_held": 5,
+      "last_update": "2026-12-17T16:34:33",
+      "signal_state": "S1 观察仓",
+      "state_days_held": 1,
       "trade_log": [
         {
           "signal_date": "2026-07-20",
@@ -474,6 +484,17 @@
           "planned_amount": 30000.0,
           "executed_amount": 29956.3,
           "shares": 24100,
+          "execution_status": "NORMAL_EXECUTE",
+          "execution_reason": "卖出信号不设低开保护，T+1开盘执行。"
+        },
+        {
+          "signal_date": "2026-12-16",
+          "trade_date": "2026-12-17",
+          "side": "SELL",
+          "open_price": 1.237,
+          "planned_amount": 20000.0,
+          "executed_amount": 19915.7,
+          "shares": 16100,
           "execution_status": "NORMAL_EXECUTE",
           "execution_reason": "卖出信号不设低开保护，T+1开盘执行。"
         }
