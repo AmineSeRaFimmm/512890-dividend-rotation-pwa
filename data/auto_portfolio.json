@@ -1,22 +1,22 @@
 {
   "capital": 100000.0,
-  "cash": 99002.1,
-  "shares_512890": 0,
-  "average_cost": null,
-  "position_value": 0.0,
-  "current_position_ratio": 0.0,
+  "cash": 79086.4,
+  "shares_512890": 16100,
+  "average_cost": 1.237,
+  "position_value": 19738.6,
+  "current_position_ratio": 0.19738599999999998,
   "pending_order": {
-    "signal_date": "2026-12-18",
-    "side": "BUY_512890",
+    "signal_date": "2026-12-21",
+    "side": "SELL_512890",
     "asset": "512890",
     "planned_amount": 20000.0,
-    "signal_close": 1.237,
-    "estimated_shares_at_signal_close": 16100,
+    "signal_close": 1.226,
+    "estimated_shares_at_signal_close": 16300,
     "status": "PENDING_NEXT_OPEN",
     "execution_rule": "T日收盘后出信号，下一交易日开盘执行；买入高开>0.8%降额，高开>1.5%暂缓；卖出直接执行。"
   },
-  "last_update": "2026-12-18T16:14:45",
-  "signal_state": "S0 空仓等待",
+  "last_update": "2026-12-21T19:49:24",
+  "signal_state": "S1 观察仓",
   "state_days_held": 1,
   "trade_log": [
     {
@@ -414,6 +414,17 @@
       "shares": 15600,
       "execution_status": "NORMAL_EXECUTE",
       "execution_reason": "卖出信号不设低开保护，T+1开盘执行。"
+    },
+    {
+      "signal_date": "2026-12-18",
+      "trade_date": "2026-12-21",
+      "side": "BUY",
+      "open_price": 1.237,
+      "planned_amount": 20000.0,
+      "executed_amount": 19915.7,
+      "shares": 16100,
+      "execution_status": "NORMAL_EXECUTE",
+      "execution_reason": "开盘价未高于信号日收盘价0.8%，正常执行。"
     }
   ]
 }
