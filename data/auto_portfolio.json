@@ -3,12 +3,12 @@
   "cash": 59005.5,
   "shares_512890": 32100,
   "average_cost": 1.2404828660436138,
-  "position_value": 39868.2,
-  "current_position_ratio": 0.398682,
+  "position_value": 40125.0,
+  "current_position_ratio": 0.40125,
   "pending_order": null,
-  "last_update": "2026-12-24T17:16:14",
+  "last_update": "2026-12-25T17:15:37",
   "signal_state": "S2 初步确认",
-  "state_days_held": 1,
+  "state_days_held": 2,
   "trade_log": [
     {
       "signal_date": "2026-07-20",
