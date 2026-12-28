@@ -3,12 +3,21 @@
   "cash": 59005.5,
   "shares_512890": 32100,
   "average_cost": 1.2404828660436138,
-  "position_value": 40125.0,
-  "current_position_ratio": 0.40125,
-  "pending_order": null,
-  "last_update": "2026-12-25T17:15:37",
+  "position_value": 40253.4,
+  "current_position_ratio": 0.402534,
+  "pending_order": {
+    "signal_date": "2026-12-28",
+    "side": "BUY_512890",
+    "asset": "512890",
+    "planned_amount": 30000.0,
+    "signal_close": 1.254,
+    "estimated_shares_at_signal_close": 23900,
+    "status": "PENDING_NEXT_OPEN",
+    "execution_rule": "T日收盘后出信号，下一交易日开盘执行；买入高开>0.8%降额，高开>1.5%暂缓；卖出直接执行。"
+  },
+  "last_update": "2026-12-28T20:50:41",
   "signal_state": "S2 初步确认",
-  "state_days_held": 2,
+  "state_days_held": 3,
   "trade_log": [
     {
       "signal_date": "2026-07-20",
