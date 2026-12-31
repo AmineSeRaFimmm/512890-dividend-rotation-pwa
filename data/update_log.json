@@ -1,10 +1,10 @@
 {
-  "last_update": "2026-12-30T17:40:54",
+  "last_update": "2026-12-31T17:54:32",
   "source": "512890:eastmoney_direct;588000:eastmoney_direct",
   "amount_basis": "512890:reported_amount;588000:reported_amount",
   "update_mode": "daily_incremental",
-  "rows": 674,
-  "latest_date": "2026-12-30",
+  "rows": 675,
+  "latest_date": "2026-12-31",
   "lookback_days": 15,
   "data_policy": "bootstrap-history rebuilds the real historical archive once; daily Actions use short-window real-data incremental updates only. Offline sample is local-test only."
 }
